@@ -9,7 +9,9 @@ Benefits
 •	Allows emergency bypass using the original system rm command. 
 
 Implementation Steps
-Step 1: Access the Root User Bash Configuration
+Step 1: 
+Access the Root User Bash Configuration
+
 Log in to the Linux server using the root account.
 Open the root user's .bashrc configuration file:
 nano /root/.bashrc
@@ -49,8 +51,10 @@ rm() {
     command rm "$@"
 }
 
-Step 3: Save and Apply Configuration Changes
+Step 3: 
+Save and Apply Configuration Changes
 Save the file and exit the editor.
+
 For nano:
 CTRL + O  → Save
 ENTER     → Confirm filename
@@ -65,7 +69,7 @@ touch /tmp/testfile.txt
 Remove the file:
 rm /tmp/testfile.txt
 Expected result:
-•	File should be deleted normally. 
+•	The file should be deleted normally. 
 •	No additional confirmation should appear. 
 
 Test 2: Delete a File From Root Directory
